@@ -1,1 +1,30 @@
 .env
+.env.*
+!.env.example
+
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python bytecode and test/type-checker caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+
+# Coverage, logs, and build artifacts
+.coverage
+.coverage.*
+htmlcov/
+*.log
+build/
+dist/
+*.egg-info/
+
+# OS/editor temporary files
+.DS_Store
+Thumbs.db
+.vscode/
