@@ -1,0 +1,52 @@
+[
+  {
+    "documento_id": "ultrasonido_obstetrico_vigente",
+    "nombre_documento": "Nuevo formato de ultrasonido",
+    "categoria": "formato_clinico",
+    "tipo_documento": "formato_ultrasonido_obstetrico",
+    "version": "vigente",
+    "roles_autorizados": ["doctora"],
+    "archivo_preparado": "ultrasonido_obstetrico_vigente.md",
+    "origen": "data/originals/nuevo formato de ultrasonido.docx"
+  },
+  {
+    "documento_id": "ultrasonido_pelvico_gestacional",
+    "nombre_documento": "Formato pélvico con campos gestacionales",
+    "categoria": "formato_clinico",
+    "tipo_documento": "formato_ultrasonido_pelvico_gestacional",
+    "version": "anterior_vigente",
+    "roles_autorizados": ["doctora"],
+    "archivo_preparado": "ultrasonido_pelvico_gestacional.md",
+    "origen": "data/originals/Ultrasonido Obstétrico.docx#formato_pelvico_gestacional"
+  },
+  {
+    "documento_id": "ultrasonido_pelvico_anatomico",
+    "nombre_documento": "Formato pélvico anatómico",
+    "categoria": "formato_clinico",
+    "tipo_documento": "formato_ultrasonido_pelvico_anatomico",
+    "version": "anterior_vigente",
+    "roles_autorizados": ["doctora"],
+    "archivo_preparado": "ultrasonido_pelvico_anatomico.md",
+    "origen": "data/originals/Ultrasonido Obstétrico.docx#formato_pelvico_anatomico"
+  },
+  {
+    "documento_id": "referencia_clinica",
+    "nombre_documento": "Formulario clínico de referencia",
+    "categoria": "formato_clinico",
+    "tipo_documento": "formulario_referencia_clinica",
+    "version": "no_indicada",
+    "roles_autorizados": ["doctora"],
+    "archivo_preparado": "referencia_clinica.md",
+    "origen": "data/originals/referencia.docx"
+  },
+  {
+    "documento_id": "diario_presion_arterial",
+    "nombre_documento": "Formato de diario de presión arterial",
+    "categoria": "formato_clinico",
+    "tipo_documento": "formulario_seguimiento_presion_arterial",
+    "version": "no_indicada",
+    "roles_autorizados": ["doctora"],
+    "archivo_preparado": "diario_presion_arterial.md",
+    "origen": "data/originals/formato de diario de presion arterial.docx"
+  }
+]
