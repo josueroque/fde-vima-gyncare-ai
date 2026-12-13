@@ -1,6 +1,10 @@
 .env
 .env.*
 !.env.example
+/data/originals/**
+!/data/originals/.gitkeep
+/storage/chroma/**
+!/storage/chroma/.gitkeep
 
 # Python virtual environments
 .venv/

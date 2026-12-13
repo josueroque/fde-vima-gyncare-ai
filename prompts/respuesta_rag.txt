@@ -1,0 +1,5 @@
+# Instrucciones de respuesta RAG
+
+TODO: definir cómo responder exclusivamente con evidencia de los fragmentos
+recuperados, cómo incluir citas y cuándo indicar que se requiere intervención
+humana.
